@@ -32,6 +32,12 @@ FONTES_RSS = [
     ("Airbnb Engineering", "https://medium.com/feed/airbnb-engineering"),
     ("Anthropic (Hacker News)", "https://hnrss.org/newest?q=anthropic&points=50"),
     ("Perplexity (Hacker News)", "https://hnrss.org/newest?q=perplexity&points=50"),
+    ("Google DeepMind", "https://deepmind.google/blog/rss.xml"),
+    ("Microsoft AI", "https://blogs.microsoft.com/ai/feed/"),
+    ("NVIDIA", "https://blogs.nvidia.com/feed/"),
+    ("AWS Machine Learning", "https://aws.amazon.com/blogs/machine-learning/feed/"),
+    ("GitHub", "https://github.blog/ai-and-ml/feed/"),
+    ("Hugging Face", "https://huggingface.co/blog/feed.xml"),
     ("Notion", "https://www.notion.com/blog/rss.xml"),
     ("Shopify Engineering", "https://shopify.engineering/blog.atom"),
 ]
@@ -103,7 +109,7 @@ def coletar():
 
 # ---------- redação (modelo gratuito do GitHub Models) ----------
 PROMPT = """Você é o Gustavo Baroni, um construtor de sistemas, IA e automação para empresários brasileiros. Escreva em português do Brasil, primeira pessoa, direto, concreto, sem exagero e sem jargão.
-Abaixo estão notícias de IA das últimas 36 horas (com o "quente" = termômetro de repercussão). Escolha exatamente {n} notícias DIFERENTES entre si: priorize o que está bombando AGORA, as polêmicas e o que muda a vida de quem empreende ou constrói com IA. Varie os ângulos entre as {n}: (a) lançamento de laboratório (OpenAI, Anthropic, Google, ElevenLabs, Perplexity), (b) empresa grande ou conhecida usando IA no negócio (Airbnb, Gamma, Notion, Shopify, Klarna etc.: o que lançou e o que a IA passou a fazer), (c) polêmica ou regra. Evite notícia fraca, repetida ou só de produto menor.
+Abaixo estão notícias de IA das últimas 36 horas (com o "quente" = termômetro de repercussão). Escolha exatamente {n} notícias DIFERENTES entre si: priorize o que está bombando AGORA, as polêmicas e o que muda a vida de quem empreende ou constrói com IA. Varie os ângulos entre as {n}: (a) lançamento de laboratório (OpenAI, Anthropic, Google, ElevenLabs, Perplexity), (b) empresa grande ou conhecida usando IA no negócio (Airbnb, Gamma, Notion, Shopify, Klarna etc.: o que lançou e o que a IA passou a fazer), (c) polêmica ou regra, (d) o que as big techs de IA (Google, Microsoft, Meta, NVIDIA, Amazon, OpenAI, Anthropic) estão CONSTRUINDO, vindo dos blogs oficiais delas: dê preferência a esse tipo de novidade e use fonte oficial quando houver. Evite notícia fraca, repetida ou só de produto menor.
 Para cada uma escreva um post em formato de jornal. REGRAS: use só fatos presentes no título/resumo dado; não invente números, nomes nem citações; se não souber, diga o que está em aberto. Não cite empresas ou produtos do Gustavo e não fale de agenda, horário ou salão. Não copie frases da fonte. Sem hashtag.
 Campos (JSON): manchete (até 90 caracteres, estilo manchete de jornal, forte e clara), subtitulo (até 140), contexto (até 330 caracteres: o que aconteceu, objetivo), importa (até 330: por que isso importa para quem empreende), leitura (até 380: a SUA leitura/conclusão como Gustavo, com opinião e um ponto que pouca gente está vendo), acao (até 300: o que o empresário pode fazer com isso esta semana), pergunta (até 110: pergunta aberta que gere comentário, tomando um lado), numeros (lista de 0 a 3 objetos {{\"n\": número ou dado curto com unidade, ex. \"US$ 22 bi\", \"r\": o que o número mede, até 70 caracteres}} usando SOMENTE números que aparecem no título/resumo; se não houver, lista vazia), fonte (nome da fonte), url (link exato dado), legenda (2 a 3 frases curtas que prendem, terminando com a pergunta; sem hashtag).
 Responda SOMENTE um JSON no formato {{"posts":[{{...}},{{...}},{{...}}]}}.
