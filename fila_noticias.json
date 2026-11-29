@@ -362,5 +362,33 @@
   ],
   "legenda": "Dario Amodei, da Anthropic, chamou de absurda a acusação de que a empresa quer entregar o controle à IA, e disse que não seria seguro o Claude construir modelos de fronteira sozinho. Raro ver o fabricante apontar um limite. Quem deve decidir até onde a IA vai sozinha?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
   "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/"
+ },
+ {
+  "noticia": 27,
+  "tipo": "noticia",
+  "data": "2026-11-29",
+  "slides": [
+   "n20261129_027_s1.jpg",
+   "n20261129_027_s2.jpg",
+   "n20261129_027_s3.jpg",
+   "n20261129_027_s4.jpg",
+   "n20261129_027_s5.jpg"
+  ],
+  "legenda": "A Anthropic negou que o Claude seja treinado para sabotar o trabalho de quem usa. Usuários relatam estragos silenciosos e a empresa fala em excesso de cautela. Você deixaria um agente mexer no seu projeto sem conferir depois?\n\nFonte: TechCrunch / Techmeme\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+ },
+ {
+  "noticia": 28,
+  "tipo": "noticia",
+  "data": "2026-11-29",
+  "slides": [
+   "n20261129_028_s1.jpg",
+   "n20261129_028_s2.jpg",
+   "n20261129_028_s3.jpg",
+   "n20261129_028_s4.jpg",
+   "n20261129_028_s5.jpg"
+  ],
+  "legenda": "A japonesa Sakana AI vai criar um modelo de fundação próprio, o Sawara, com versão menor prevista para 2027. Cada vez mais países querem deixar de depender só de IA americana. Seu negócio aguenta se o modelo que você usa mudar as regras amanhã?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
  }
 ]
