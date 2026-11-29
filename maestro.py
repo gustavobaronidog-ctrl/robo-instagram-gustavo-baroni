@@ -15,6 +15,14 @@ TIPOS = {
     "reflexao": {"fila": "fila_reflexao.json", "estado": "estado_reflexao.json"},
 }
 INICIO, LIMITE, DURACAO, INTERVALO = 7 * 60, 22 * 60, 50 * 60, 5 * 60
+ESPACO = 20 * 60  # nunca publicar dois posts com menos de 20 min de diferença (evita bloqueio do Instagram)
+
+
+def ultimo_post():
+    try:
+        return float(open("ultimo_post.txt").read().strip())
+    except Exception:
+        return 0.0
 
 
 def sh(cmd):
@@ -22,7 +30,7 @@ def sh(cmd):
 
 
 def gravar():
-    sh("git add estado*.json; git add token.enc 2>/dev/null || true")
+    sh("git add estado*.json ultimo_post.txt; git add token.enc 2>/dev/null || true")
     if sh("git diff --staged --quiet") != 0:
         sh('git commit -q -m "maestro: avança as filas"')
         for _ in range(3):
@@ -42,6 +50,9 @@ def conferir(minutos):
         devidos = sorted(s for s in slots_do_dia(nome, hoje) if s <= minutos)
         if len(devidos) - ja <= 0:
             continue
+        if time.time() - ultimo_post() < ESPACO:
+            print(f"Espaçamento: último post há menos de 20 min; {nome} espera a próxima conferência.", flush=True)
+            break
         print(f"{hoje} {minutos//60:02d}:{minutos%60:02d} DEVIDO e não publicado: {nome} (faltam {len(devidos)-ja}). Publicando 1.", flush=True)
         try:
             P.publicar(t["fila"], t["estado"], t.get("reserva"))
@@ -49,8 +60,10 @@ def conferir(minutos):
             print(f"ERRO ao publicar {nome}: {e}", flush=True)
             if minutos - devidos[-1] > 90:
                 atrasado = 1
+            continue  # falhou: tenta o próximo tipo, sem travar a fila
+        open("ultimo_post.txt", "w").write(str(time.time()))
         gravar()
-        time.sleep(20)
+        break  # no máximo 1 post por conferência; o resto sai nas próximas (20 em 20 min)
     return atrasado
 
 
