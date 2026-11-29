@@ -52,14 +52,9 @@ jobs:
           git pull --rebase -q || true
           git push || true
 
-      - name: Ligar a proxima rodada (so entre 7h e 22h de Brasilia)
+      - name: Ligar a proxima rodada (a corrente nunca para)
         if: always() && env.TEM_TOKEN == '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          H=$(TZ=America/Sao_Paulo date +%H)
-          if [ "$H" -ge 7 ] && [ "$H" -lt 22 ]; then
-            gh workflow run maestro.yml --repo "$GITHUB_REPOSITORY" --ref main
-          else
-            echo "Fora do horario (7h-22h): nao liga a proxima rodada."
-          fi
+          gh workflow run maestro.yml --repo "$GITHUB_REPOSITORY" --ref main

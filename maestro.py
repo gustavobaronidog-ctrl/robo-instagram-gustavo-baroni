@@ -60,8 +60,11 @@ def main():
         agora = P.agora_brt()
         minutos = agora.hour * 60 + agora.minute
         if minutos < INICIO or minutos > LIMITE:
-            print("Fora do horário (7h-22h): nada a fazer.", flush=True)
-            break
+            print("Fora do horário (7h-22h): aguardando (a corrente nunca para, assim a manhã não depende do cron do GitHub).", flush=True)
+            if time.time() - inicio + INTERVALO > DURACAO:
+                break
+            time.sleep(INTERVALO)
+            continue
         sh("git pull --rebase -q")
         try:
             import importlib; importlib.reload(P)  # pega correções novas sem esperar a próxima rodada
