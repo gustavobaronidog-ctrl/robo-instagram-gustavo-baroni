@@ -418,5 +418,61 @@
   ],
   "legenda": "O Google lançou o Gemini 4 Neon, feito para entregar projeto complexo do começo ao fim, com 1 milhão de tokens de contexto. O recado dos grandes laboratórios é claro: agente que toca trabalho longo. Você usa um modelo só ou escolhe por tarefa?\n\nFonte: Ai.Alvin\n\n@gustavobaroni.ai",
   "url": "https://aialvin.substack.com/p/ais-wildest-week-of-2026-nov22-2026"
+ },
+ {
+  "noticia": 31,
+  "tipo": "noticia",
+  "data": "2026-11-30",
+  "slides": [
+   "n20261130_031_s1.jpg",
+   "n20261130_031_s2.jpg",
+   "n20261130_031_s3.jpg",
+   "n20261130_031_s4.jpg",
+   "n20261130_031_s5.jpg"
+  ],
+  "legenda": "O Google abriu o Gemini 4 Carbon para todos, com preço promocional que dobra em 1º/12. Quem constrói em cima de IA tem um dia para testar barato. Você testa modelo novo na hora ou espera?\n\nFonte: Google (via AI Daily Digest)\n\n@gustavobaroni.ai",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-4-carbon-now-available"
+ },
+ {
+  "noticia": 32,
+  "tipo": "noticia",
+  "data": "2026-11-30",
+  "slides": [
+   "n20261130_032_s1.jpg",
+   "n20261130_032_s2.jpg",
+   "n20261130_032_s3.jpg",
+   "n20261130_032_s4.jpg",
+   "n20261130_032_s5.jpg"
+  ],
+  "legenda": "A Airbnb vai lançar em 2027 um agente que monta a tela na hora para cada viagem, em vez de só responder com texto. Isso muda o que significa ter um app. Interface que se refaz a cada pedido é futuro ou enfeite?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/11/05/airbnb-says-its-launching-an-ai-travel-agent-in-the-first-half-of-2027/"
+ },
+ {
+  "noticia": 33,
+  "tipo": "noticia",
+  "data": "2026-11-30",
+  "slides": [
+   "n20261130_033_s1.jpg",
+   "n20261130_033_s2.jpg",
+   "n20261130_033_s3.jpg",
+   "n20261130_033_s4.jpg",
+   "n20261130_033_s5.jpg"
+  ],
+  "legenda": "A OpenAI processou a Apple de volta, com acusações de segredo comercial e pressão em fornecedores. A Apple nega tudo e o julgamento só vem em 2027. De que lado você fica?\n\nFonte: AI Daily Digest e The Decoder\n\n@gustavobaroni.ai",
+  "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/"
+ },
+ {
+  "noticia": 34,
+  "tipo": "noticia",
+  "data": "2026-11-30",
+  "slides": [
+   "n20261130_034_s1.jpg",
+   "n20261130_034_s2.jpg",
+   "n20261130_034_s3.jpg",
+   "n20261130_034_s4.jpg",
+   "n20261130_034_s5.jpg"
+  ],
+  "legenda": "A Microsoft mediu e o agente de código muda 2,33 vezes mais linhas que um humano para resolver o mesmo problema. Pedir para fazer o mínimo quase não ajudou. Você revisa o diff linha a linha?\n\nFonte: Microsoft Research (arXiv)\n\n@gustavobaroni.ai",
+  "url": "https://arxiv.org/abs/2611.34875"
  }
 ]
