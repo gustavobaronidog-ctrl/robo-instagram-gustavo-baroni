@@ -474,5 +474,61 @@
   ],
   "legenda": "A Microsoft mediu e o agente de código muda 2,33 vezes mais linhas que um humano para resolver o mesmo problema. Pedir para fazer o mínimo quase não ajudou. Você revisa o diff linha a linha?\n\nFonte: Microsoft Research (arXiv)\n\n@gustavobaroni.ai",
   "url": "https://arxiv.org/abs/2611.34875"
+ },
+ {
+  "noticia": 35,
+  "tipo": "noticia",
+  "data": "2026-12-01",
+  "slides": [
+   "n20261201_035_s1.jpg",
+   "n20261201_035_s2.jpg",
+   "n20261201_035_s3.jpg",
+   "n20261201_035_s4.jpg",
+   "n20261201_035_s5.jpg"
+  ],
+  "legenda": "A Anthropic adiou seu próximo modelo e defende leis para frear o avanço da IA. Enquanto o debate regulatório esquenta, a corrida prática nos negócios continua. Você acha que as empresas de IA devem desacelerar por leis ou o mercado deve correr livre?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-AI-model-as-Amodei-calls-for-laws-to-slow-the-frontier/"
+ },
+ {
+  "noticia": 36,
+  "tipo": "noticia",
+  "data": "2026-12-01",
+  "slides": [
+   "n20261201_036_s1.jpg",
+   "n20261201_036_s2.jpg",
+   "n20261201_036_s3.jpg",
+   "n20261201_036_s4.jpg",
+   "n20261201_036_s5.jpg"
+  ],
+  "legenda": "A Amazon lançou o Quick com agentes autônomos que editam documentos e planilhas diretamente. É a IA deixando de ser chat para virar executora no trabalho. Sua empresa usaria agentes autônomos para editar planilhas e documentos no dia a dia?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+ },
+ {
+  "noticia": 37,
+  "tipo": "noticia",
+  "data": "2026-12-01",
+  "slides": [
+   "n20261201_037_s1.jpg",
+   "n20261201_037_s2.jpg",
+   "n20261201_037_s3.jpg",
+   "n20261201_037_s4.jpg",
+   "n20261201_037_s5.jpg"
+  ],
+  "legenda": "Casos federais rastrearam quase um bilhão de dólares em chips da Nvidia desviados para a China. O hardware continua sendo o maior gargalo da inteligência artificial. O controle severo sobre chips vai desacelerar a inovação ou só inflacionar os custos na nuvem?\n\nFonte: Hacker News\n\n@gustavobaroni.ai",
+  "url": "https://ailately.com/articles/chip-smuggling-route-to-china"
+ },
+ {
+  "noticia": 38,
+  "tipo": "noticia",
+  "data": "2026-12-01",
+  "slides": [
+   "n20261201_038_s1.jpg",
+   "n20261201_038_s2.jpg",
+   "n20261201_038_s3.jpg",
+   "n20261201_038_s4.jpg",
+   "n20261201_038_s5.jpg"
+  ],
+  "legenda": "O Google detalhou como o Gemini 4 e agentes autônomos estão transformando a criação de software. A capacidade de entrega das equipes técnicas está escalando como nunca. Sua equipe de tecnologia já está usando agentes autônomos para acelerar as entregas diárias?\n\nFonte: Google AI\n\n@gustavobaroni.ai",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
  }
 ]
