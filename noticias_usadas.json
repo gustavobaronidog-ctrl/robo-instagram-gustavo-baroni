@@ -150,5 +150,21 @@
  {
   "titulo": "Google mostra como agentes autônomos e Gemini 4 estão mudando a engenharia de software",
   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+ },
+ {
+  "titulo": "Shopify coloca agentes de IA no checkout e redefine a compra online",
+  "url": "https://shopify.engineering/webmcp"
+ },
+ {
+  "titulo": "Character.AI quer vender dados de usuários por US$ 10 milhões",
+  "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+ },
+ {
+  "titulo": "Amazon lança Ergo, seu primeiro modelo aberto para blindar empresas",
+  "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+ },
+ {
+  "titulo": "NVIDIA e SpaceX levam supercomputadores de IA para a órbita da Terra",
+  "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
  }
 ]

@@ -530,5 +530,61 @@
   ],
   "legenda": "O Google detalhou como o Gemini 4 e agentes autônomos estão transformando a criação de software. A capacidade de entrega das equipes técnicas está escalando como nunca. Sua equipe de tecnologia já está usando agentes autônomos para acelerar as entregas diárias?\n\nFonte: Google AI\n\n@gustavobaroni.ai",
   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+ },
+ {
+  "noticia": 39,
+  "tipo": "noticia",
+  "data": "2026-12-02",
+  "slides": [
+   "n20261202_039_s1.jpg",
+   "n20261202_039_s2.jpg",
+   "n20261202_039_s3.jpg",
+   "n20261202_039_s4.jpg",
+   "n20261202_039_s5.jpg"
+  ],
+  "legenda": "A Shopify começou a adaptar o checkout para que agentes de IA comprem por você. Não se trata de mais um chatbot, mas de uma mudança total na forma como produtos são vendidos. Você prefere deixar a IA fechar pedidos na sua loja ou ainda quer o cliente clicando em cada etapa?\n\nFonte: Shopify Engineering\n\n@gustavobaroni.ai",
+  "url": "https://shopify.engineering/webmcp"
+ },
+ {
+  "noticia": 40,
+  "tipo": "noticia",
+  "data": "2026-12-02",
+  "slides": [
+   "n20261202_040_s1.jpg",
+   "n20261202_040_s2.jpg",
+   "n20261202_040_s3.jpg",
+   "n20261202_040_s4.jpg",
+   "n20261202_040_s5.jpg"
+  ],
+  "legenda": "A Character.AI quebrou e quer repassar o histórico de conversas dos usuários por US$ 10 milhões. Quarenta e dois procuradores tentam bloquear a venda na justiça. Sua empresa aceita rodar dados de clientes em plataformas que podem vender sua base se falirem?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+ },
+ {
+  "noticia": 41,
+  "tipo": "noticia",
+  "data": "2026-12-02",
+  "slides": [
+   "n20261202_041_s1.jpg",
+   "n20261202_041_s2.jpg",
+   "n20261202_041_s3.jpg",
+   "n20261202_041_s4.jpg",
+   "n20261202_041_s5.jpg"
+  ],
+  "legenda": "A Amazon lançou o Ergo, seu modelo aberto criado para proteger os dados das corporações. A proposta é evitar que sua operação sirva de treinamento para fornecedores externos. Vale a pena pagar APIs fechadas mais caras só para não ter o trabalho de rodar modelos na sua própria nuvem?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+ },
+ {
+  "noticia": 42,
+  "tipo": "noticia",
+  "data": "2026-12-02",
+  "slides": [
+   "n20261202_042_s1.jpg",
+   "n20261202_042_s2.jpg",
+   "n20261202_042_s3.jpg",
+   "n20261202_042_s4.jpg",
+   "n20261202_042_s5.jpg"
+  ],
+  "legenda": "A NVIDIA se juntou à SpaceX para colocar supercomputadores no espaço a partir de 2027. O objetivo é contornar os limites elétricos e térmicos dos data centers na Terra. Você acha que colocar data centers no espaço é necessidade real de energia ou mero marketing de big tech?\n\nFonte: NVIDIA\n\n@gustavobaroni.ai",
+  "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
  }
 ]
