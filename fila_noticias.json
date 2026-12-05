@@ -586,5 +586,61 @@
   ],
   "legenda": "A NVIDIA se juntou à SpaceX para colocar supercomputadores no espaço a partir de 2027. O objetivo é contornar os limites elétricos e térmicos dos data centers na Terra. Você acha que colocar data centers no espaço é necessidade real de energia ou mero marketing de big tech?\n\nFonte: NVIDIA\n\n@gustavobaroni.ai",
   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+ },
+ {
+  "noticia": 43,
+  "tipo": "noticia",
+  "data": "2026-12-05",
+  "slides": [
+   "n20261205_043_s1.jpg",
+   "n20261205_043_s2.jpg",
+   "n20261205_043_s3.jpg",
+   "n20261205_043_s4.jpg",
+   "n20261205_043_s5.jpg"
+  ],
+  "legenda": "OpenAI e Anthropic deixaram a rivalidade de lado para emitir uma declaração conjunta sobre avanços de IA na criptografia. Quando concorrentes desse porte se unem para um aviso público, a infraestrutura da internet está no centro do debate. Você confia que a segurança digital atual vai aguentar a evolução dos modelos de IA nos próximos anos?\n\nFonte: Anthropic\n\n@gustavobaroni.ai",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+ },
+ {
+  "noticia": 44,
+  "tipo": "noticia",
+  "data": "2026-12-05",
+  "slides": [
+   "n20261205_044_s1.jpg",
+   "n20261205_044_s2.jpg",
+   "n20261205_044_s3.jpg",
+   "n20261205_044_s4.jpg",
+   "n20261205_044_s5.jpg"
+  ],
+  "legenda": "A Shopify começou a usar LLMs nos bastidores para padronizar opções de produtos e preparar suas lojas para a busca por IA. O maior gargalo para vender com inteligência artificial ainda é a bagunça dos dados básicos. O seu catálogo de produtos já está estruturado para ser lido e vendido por agentes de IA?\n\nFonte: Shopify Engineering\n\n@gustavobaroni.ai",
+  "url": "https://shopify.engineering/option-standardization"
+ },
+ {
+  "noticia": 45,
+  "tipo": "noticia",
+  "data": "2026-12-05",
+  "slides": [
+   "n20261205_045_s1.jpg",
+   "n20261205_045_s2.jpg",
+   "n20261205_045_s3.jpg",
+   "n20261205_045_s4.jpg",
+   "n20261205_045_s5.jpg"
+  ],
+  "legenda": "Em depoimento fechado ao Congresso dos EUA, o CEO da Nvidia repetiu 'não me lembro' 138 vezes diante de investigações sobre chips. Quando a maior fornecedora de hardware de IA vira alvo político, toda a cadeia sente o tremor. As pressões políticas sobre quem fabrica chips de IA já deveriam preocupar quem só consome a ponta?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+ },
+ {
+  "noticia": 46,
+  "tipo": "noticia",
+  "data": "2026-12-05",
+  "slides": [
+   "n20261205_046_s1.jpg",
+   "n20261205_046_s2.jpg",
+   "n20261205_046_s3.jpg",
+   "n20261205_046_s4.jpg",
+   "n20261205_046_s5.jpg"
+  ],
+  "legenda": "Um alerta de consumo de IA que atrasou 10 horas no Google Cloud gerou um prejuízo de 76 mil dólares e envio para cobrança. Monitoramento sem botão de parada automática é uma bomba-relógio para qualquer negócio. Sua empresa tem limites rígidos de corte de gastos com IA ou você ainda depende de alertas de e-mail?\n\nFonte: Hacker News\n\n@gustavobaroni.ai",
+  "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
  }
 ]
