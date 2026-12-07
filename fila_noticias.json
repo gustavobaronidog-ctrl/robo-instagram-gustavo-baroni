@@ -642,5 +642,61 @@
   ],
   "legenda": "Um alerta de consumo de IA que atrasou 10 horas no Google Cloud gerou um prejuízo de 76 mil dólares e envio para cobrança. Monitoramento sem botão de parada automática é uma bomba-relógio para qualquer negócio. Sua empresa tem limites rígidos de corte de gastos com IA ou você ainda depende de alertas de e-mail?\n\nFonte: Hacker News\n\n@gustavobaroni.ai",
   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+ },
+ {
+  "noticia": 47,
+  "tipo": "noticia",
+  "data": "2026-12-07",
+  "slides": [
+   "n20261207_047_s1.jpg",
+   "n20261207_047_s2.jpg",
+   "n20261207_047_s3.jpg",
+   "n20261207_047_s4.jpg",
+   "n20261207_047_s5.jpg"
+  ],
+  "legenda": "As maiores empresas de IA se uniram para integrar agentes entre plataformas diferentes. Isso deve mudar a forma como conectamos automações no dia a dia dos negócios. Você acredita que um padrão único entre empresas concorrentes vai funcionar na prática?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+ },
+ {
+  "noticia": 48,
+  "tipo": "noticia",
+  "data": "2026-12-07",
+  "slides": [
+   "n20261207_048_s1.jpg",
+   "n20261207_048_s2.jpg",
+   "n20261207_048_s3.jpg",
+   "n20261207_048_s4.jpg",
+   "n20261207_048_s5.jpg"
+  ],
+  "legenda": "A DoorDash fechou uma parceria para liberar entregas acionadas por agentes de IA. O processo de compra está migrando para sistemas autônomos. Sua empresa está pronta para vender diretamente para um agente de IA em vez de uma pessoa?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+ },
+ {
+  "noticia": 49,
+  "tipo": "noticia",
+  "data": "2026-12-07",
+  "slides": [
+   "n20261207_049_s1.jpg",
+   "n20261207_049_s2.jpg",
+   "n20261207_049_s3.jpg",
+   "n20261207_049_s4.jpg",
+   "n20261207_049_s5.jpg"
+  ],
+  "legenda": "Um acordo entre Nvidia e reguladores chineses ajudou no treinamento do DeepSeek em 2024. A disputa por chips molda a eficiência da IA global. Você confia em utilizar modelos treinados em meio a acordos e disputas geopolíticas?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+ },
+ {
+  "noticia": 50,
+  "tipo": "noticia",
+  "data": "2026-12-07",
+  "slides": [
+   "n20261207_050_s1.jpg",
+   "n20261207_050_s2.jpg",
+   "n20261207_050_s3.jpg",
+   "n20261207_050_s4.jpg",
+   "n20261207_050_s5.jpg"
+  ],
+  "legenda": "O GitHub lançou o Copilot Fusion para orquestrar modelos e reduzir custos no desenvolvimento de código. Selecionar o modelo certo para cada etapa garante eficiência financeira. Sua empresa já monitora e otimiza o custo de tokens por tarefa executada por IA?\n\nFonte: GitHub\n\n@gustavobaroni.ai",
+  "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
  }
 ]

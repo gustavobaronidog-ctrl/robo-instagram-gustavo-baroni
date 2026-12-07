@@ -182,5 +182,21 @@
  {
   "titulo": "Falha em alerta de IA do Google Cloud gera cobrança de 76 mil dólares",
   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+ },
+ {
+  "titulo": "Nvidia, Microsoft e OpenAI criam padrão para conectar agentes de IA",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+ },
+ {
+  "titulo": "DoorDash e Instinct fecham parceria para entregas acionadas por agentes",
+  "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+ },
+ {
+  "titulo": "Acordo secreto da Nvidia na China ajudou a treinar modelos como o DeepSeek",
+  "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+ },
+ {
+  "titulo": "GitHub lança Copilot Fusion com liderança em código e custo menor",
+  "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
  }
 ]
