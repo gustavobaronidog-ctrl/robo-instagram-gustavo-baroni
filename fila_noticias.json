@@ -698,5 +698,61 @@
   ],
   "legenda": "O GitHub lançou o Copilot Fusion para orquestrar modelos e reduzir custos no desenvolvimento de código. Selecionar o modelo certo para cada etapa garante eficiência financeira. Sua empresa já monitora e otimiza o custo de tokens por tarefa executada por IA?\n\nFonte: GitHub\n\n@gustavobaroni.ai",
   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+ },
+ {
+  "noticia": 51,
+  "tipo": "noticia",
+  "data": "2026-12-08",
+  "slides": [
+   "n20261208_051_s1.jpg",
+   "n20261208_051_s2.jpg",
+   "n20261208_051_s3.jpg",
+   "n20261208_051_s4.jpg",
+   "n20261208_051_s5.jpg"
+  ],
+  "legenda": "O Google atualizou a geração de imagens para dar controle real ao usuário, permitindo trabalhar com camadas e edições sem destruir o arquivo original. Essa mudança transforma o uso da IA no design comercial. Você prefere modelos de imagem focados em comandos rápidos ou em controle detalhado por camadas?\n\nFonte: Google DeepMind\n\n@gustavobaroni.ai",
+  "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+ },
+ {
+  "noticia": 52,
+  "tipo": "noticia",
+  "data": "2026-12-08",
+  "slides": [
+   "n20261208_052_s1.jpg",
+   "n20261208_052_s2.jpg",
+   "n20261208_052_s3.jpg",
+   "n20261208_052_s4.jpg",
+   "n20261208_052_s5.jpg"
+  ],
+  "legenda": "O Canva lançou o agente Cora para automatizar a criação de apresentações e documentos em todo o seu ecossistema. É a resposta da empresa para tentar acelerar seu crescimento com automação operacional. Sua empresa já confia em agentes de IA para criar materiais de comunicação direto na plataforma?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
+  "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+ },
+ {
+  "noticia": 53,
+  "tipo": "noticia",
+  "data": "2026-12-08",
+  "slides": [
+   "n20261208_053_s1.jpg",
+   "n20261208_053_s2.jpg",
+   "n20261208_053_s3.jpg",
+   "n20261208_053_s4.jpg",
+   "n20261208_053_s5.jpg"
+  ],
+  "legenda": "A Anthropic bloqueou o Claude de pesquisar formas de quebrar a criptografia da internet devido ao avanço do modelo. A decisão reflete o risco crescente da IA na segurança de dados. As regras impostas pelos laboratórios de IA são suficientes para proteger a segurança das empresas?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+ },
+ {
+  "noticia": 54,
+  "tipo": "noticia",
+  "data": "2026-12-08",
+  "slides": [
+   "n20261208_054_s1.jpg",
+   "n20261208_054_s2.jpg",
+   "n20261208_054_s3.jpg",
+   "n20261208_054_s4.jpg",
+   "n20261208_054_s5.jpg"
+  ],
+  "legenda": "A Perplexity e a NVIDIA uniram forças para rodar agentes de IA direto no computador do usuário usando modelos abertos. A própria NVIDIA adotou a solução para acelerar o trabalho de seus times. Você pretende migrar a automação da sua empresa da nuvem para execução local nas máquinas?\n\nFonte: NVIDIA\n\n@gustavobaroni.ai",
+  "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
  }
 ]

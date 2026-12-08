@@ -198,5 +198,21 @@
  {
   "titulo": "GitHub lança Copilot Fusion com liderança em código e custo menor",
   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+ },
+ {
+  "titulo": "Google lança Nano Banana 3 para edição de imagem em camadas",
+  "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+ },
+ {
+  "titulo": "Canva lança agente de IA Cora para criar designs em toda a sua plataforma",
+  "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+ },
+ {
+  "titulo": "Anthropic proíbe o uso do Claude para quebrar sistemas de criptografia",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+ },
+ {
+  "titulo": "Perplexity e NVIDIA levam agentes de IA para máquinas locais dos usuários",
+  "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
  }
 ]
