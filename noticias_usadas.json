@@ -214,5 +214,21 @@
  {
   "titulo": "Perplexity e NVIDIA levam agentes de IA para máquinas locais dos usuários",
   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+ },
+ {
+  "titulo": "AWS lança ferramenta para agentes de IA realizarem pagamentos diretos",
+  "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/"
+ },
+ {
+  "titulo": "Mazda faz parceria com a OpenAI para redesenhar carros usando agentes de IA",
+  "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+ },
+ {
+  "titulo": "Anthropic lança ferramenta para buscar e compartilhar criações do Claude em equipes",
+  "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+ },
+ {
+  "titulo": "OpenAI implementa avisos e bloqueio automático de contas por risco de violência no ChatGPT",
+  "url": "https://openai.com/index/violence-interventions-in-chatgpt"
  }
 ]

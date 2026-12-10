@@ -754,5 +754,61 @@
   ],
   "legenda": "A Perplexity e a NVIDIA uniram forças para rodar agentes de IA direto no computador do usuário usando modelos abertos. A própria NVIDIA adotou a solução para acelerar o trabalho de seus times. Você pretende migrar a automação da sua empresa da nuvem para execução local nas máquinas?\n\nFonte: NVIDIA\n\n@gustavobaroni.ai",
   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+ },
+ {
+  "noticia": 55,
+  "tipo": "noticia",
+  "data": "2026-12-09",
+  "slides": [
+   "n20261209_055_s1.jpg",
+   "n20261209_055_s2.jpg",
+   "n20261209_055_s3.jpg",
+   "n20261209_055_s4.jpg",
+   "n20261209_055_s5.jpg"
+  ],
+  "legenda": "A Amazon liberou infraestrutura para agentes de IA cobrarem direto no chat com aprovação humana. A fronteira entre suporte e vendas sumiu. Você confiaria em um agente de IA para fechar compras por você se precisasse apenas aprovar o valor?\n\nFonte: AWS Machine Learning\n\n@gustavobaroni.ai",
+  "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/"
+ },
+ {
+  "noticia": 56,
+  "tipo": "noticia",
+  "data": "2026-12-09",
+  "slides": [
+   "n20261209_056_s1.jpg",
+   "n20261209_056_s2.jpg",
+   "n20261209_056_s3.jpg",
+   "n20261209_056_s4.jpg",
+   "n20261209_056_s5.jpg"
+  ],
+  "legenda": "A Mazda está usando agentes da OpenAI para simular testes de colisão e aerodinâmica antes de construir peças. O jogo muda quando a IA vira simulação física. O seu setor já está usando IA para simulação ou ainda trata a tecnologia apenas como gerador de texto?\n\nFonte: OpenAI\n\n@gustavobaroni.ai",
+  "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+ },
+ {
+  "noticia": 57,
+  "tipo": "noticia",
+  "data": "2026-12-09",
+  "slides": [
+   "n20261209_057_s1.jpg",
+   "n20261209_057_s2.jpg",
+   "n20261209_057_s3.jpg",
+   "n20261209_057_s4.jpg",
+   "n20261209_057_s5.jpg"
+  ],
+  "legenda": "A Anthropic lançou um feed interno para equipes compartilharem códigos e documentos criados no Claude. Acabou o trabalho duplicado em abas isoladas. Na sua empresa, as soluções criadas em IA ficam presas no chat de cada funcionário ou são compartilhadas?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+ },
+ {
+  "noticia": 58,
+  "tipo": "noticia",
+  "data": "2026-12-09",
+  "slides": [
+   "n20261209_058_s1.jpg",
+   "n20261209_058_s2.jpg",
+   "n20261209_058_s3.jpg",
+   "n20261209_058_s4.jpg",
+   "n20261209_058_s5.jpg"
+  ],
+  "legenda": "A OpenAI começou a bloquear contas e interromper chats automaticamente ao detectar menções ou riscos de violência. A moderação de IA está cada vez mais rígida. As plataformas de IA devem ter autoridade para pausar contas automaticamente ao detectar riscos nas conversas?\n\nFonte: OpenAI\n\n@gustavobaroni.ai",
+  "url": "https://openai.com/index/violence-interventions-in-chatgpt"
  }
 ]
