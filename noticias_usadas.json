@@ -230,5 +230,21 @@
  {
   "titulo": "OpenAI implementa avisos e bloqueio automático de contas por risco de violência no ChatGPT",
   "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+ },
+ {
+  "titulo": "Amazon libera pagamentos diretos dentro de chats de IA com Stripe e PayPal",
+  "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/"
+ },
+ {
+  "titulo": "Anthropic lança a Explore, uma loja de aplicativos para o Claude Artifacts",
+  "url": "https://claude.com/resources/articles/explore-artifacts"
+ },
+ {
+  "titulo": "OpenAI implementa bloqueios automáticos no ChatGPT para conversas violentas",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+ },
+ {
+  "titulo": "Startup Hercules capta US$ 41 mi para levar desenvolvimento por IA às empresas",
+  "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
  }
 ]

@@ -810,5 +810,61 @@
   ],
   "legenda": "A OpenAI começou a bloquear contas e interromper chats automaticamente ao detectar menções ou riscos de violência. A moderação de IA está cada vez mais rígida. As plataformas de IA devem ter autoridade para pausar contas automaticamente ao detectar riscos nas conversas?\n\nFonte: OpenAI\n\n@gustavobaroni.ai",
   "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+ },
+ {
+  "noticia": 59,
+  "tipo": "noticia",
+  "data": "2026-12-10",
+  "slides": [
+   "n20261210_059_s1.jpg",
+   "n20261210_059_s2.jpg",
+   "n20261210_059_s3.jpg",
+   "n20261210_059_s4.jpg",
+   "n20261210_059_s5.jpg"
+  ],
+  "legenda": "A Amazon acabou de transformar assistentes de IA em caixas registradoras com Stripe e PayPal. O checkout tradicional em sites está ficando ultrapassado. Você confiaria em deixar um agente de IA fechar vendas e processar pagamentos pelo seu negócio hoje?\n\nFonte: AWS Machine Learning\n\n@gustavobaroni.ai",
+  "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/"
+ },
+ {
+  "noticia": 60,
+  "tipo": "noticia",
+  "data": "2026-12-10",
+  "slides": [
+   "n20261210_060_s1.jpg",
+   "n20261210_060_s2.jpg",
+   "n20261210_060_s3.jpg",
+   "n20261210_060_s4.jpg",
+   "n20261210_060_s5.jpg"
+  ],
+  "legenda": "A Anthropic lançou uma loja oficial para compartilhar microaplicativos gerados no Claude. A criação de software corporativo mudou de figura. Você acha que lojas de microapps de IA vão substituir os softwares SaaS tradicionais nas empresas?\n\nFonte: Anthropic\n\n@gustavobaroni.ai",
+  "url": "https://claude.com/resources/articles/explore-artifacts"
+ },
+ {
+  "noticia": 61,
+  "tipo": "noticia",
+  "data": "2026-12-10",
+  "slides": [
+   "n20261210_061_s1.jpg",
+   "n20261210_061_s2.jpg",
+   "n20261210_061_s3.jpg",
+   "n20261210_061_s4.jpg",
+   "n20261210_061_s5.jpg"
+  ],
+  "legenda": "A OpenAI reforçou o cerco e agora pode pausar contas que demonstrarem comportamento violento no ChatGPT. A moderação de IA está cada vez mais rígida. A OpenAI está certa em intervir e bloquear contas automaticamente ou isso é controle excessivo?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+ },
+ {
+  "noticia": 62,
+  "tipo": "noticia",
+  "data": "2026-12-10",
+  "slides": [
+   "n20261210_062_s1.jpg",
+   "n20261210_062_s2.jpg",
+   "n20261210_062_s3.jpg",
+   "n20261210_062_s4.jpg",
+   "n20261210_062_s5.jpg"
+  ],
+  "legenda": "A Hercules captou US$ 41 milhões para ajudar empresas a trocar pacotes SaaS por softwares próprios gerados por IA. É a ascensão do desenvolvimento sob medida. Sua empresa deveria construir softwares próprios com IA em vez de pagar assinaturas mensais de SaaS?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
  }
 ]
