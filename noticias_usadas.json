@@ -246,5 +246,21 @@
  {
   "titulo": "Startup Hercules capta US$ 41 mi para levar desenvolvimento por IA às empresas",
   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+ },
+ {
+  "titulo": "Google lanca modelos Gemini dedicados a transcricao de audio",
+  "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+ },
+ {
+  "titulo": "Nvidia quer reter propriedade de sistemas para conter contrabando",
+  "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+ },
+ {
+  "titulo": "Projetos de lei nos EUA miram modelos de IA com pesos abertos",
+  "url": "https://twitter.com/superalesha/status/2130956967006908910"
+ },
+ {
+  "titulo": "GUESS usa Amazon Bedrock para criar assistente de looks de compras",
+  "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/"
  }
 ]

@@ -866,5 +866,61 @@
   ],
   "legenda": "A Hercules captou US$ 41 milhões para ajudar empresas a trocar pacotes SaaS por softwares próprios gerados por IA. É a ascensão do desenvolvimento sob medida. Sua empresa deveria construir softwares próprios com IA em vez de pagar assinaturas mensais de SaaS?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+ },
+ {
+  "noticia": 63,
+  "tipo": "noticia",
+  "data": "2026-12-11",
+  "slides": [
+   "n20261211_063_s1.jpg",
+   "n20261211_063_s2.jpg",
+   "n20261211_063_s3.jpg",
+   "n20261211_063_s4.jpg",
+   "n20261211_063_s5.jpg"
+  ],
+  "legenda": "O Google lancou dois modelos especificos para transcrever audio dentro do app do Gemini. A entrada de voz precisa e a base de qualquer automacao seria no dia a dia. Voce ja usa IA para transcrever reunioes ou sua equipe ainda anota no papel?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
+  "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+ },
+ {
+  "noticia": 64,
+  "tipo": "noticia",
+  "data": "2026-12-11",
+  "slides": [
+   "n20261211_064_s1.jpg",
+   "n20261211_064_s2.jpg",
+   "n20261211_064_s3.jpg",
+   "n20261211_064_s4.jpg",
+   "n20261211_064_s5.jpg"
+  ],
+  "legenda": "A Nvidia esta cogitando nao vender mais sistemas avancados, mantendo a posse deles para evitar repasses indevidos. Isso pode mudar a forma como as empresas acessam poder de computacao bruto. Voce prefere servidores proprios ou alugar toda a infra sob regras externas?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
+  "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+ },
+ {
+  "noticia": 65,
+  "tipo": "noticia",
+  "data": "2026-12-11",
+  "slides": [
+   "n20261211_065_s1.jpg",
+   "n20261211_065_s2.jpg",
+   "n20261211_065_s3.jpg",
+   "n20261211_065_s4.jpg",
+   "n20261211_065_s5.jpg"
+  ],
+  "legenda": "Dois projetos de lei nos EUA querem barrar a distribuicao livre de pesos de IA e impor checagens severas. Isso atinge diretamente quem usa modelos abertos para manter custos baixos. Voce acha que restringir modelos abertos protege ou so cria monopolio?\n\nFonte: Hacker News\n\n@gustavobaroni.ai",
+  "url": "https://twitter.com/superalesha/status/2130956967006908910"
+ },
+ {
+  "noticia": 66,
+  "tipo": "noticia",
+  "data": "2026-12-11",
+  "slides": [
+   "n20261211_066_s1.jpg",
+   "n20261211_066_s2.jpg",
+   "n20261211_066_s3.jpg",
+   "n20261211_066_s4.jpg",
+   "n20261211_066_s5.jpg"
+  ],
+  "legenda": "A GUESS colocou agentes de IA na AWS para transformar pedidos livres de clientes em compras reais do catalogo. E a IA gerando faturamento direto em vez de apenas bater papo. No seu negocio, o cliente ja pede solucoes prontas ou ainda precisa procurar produto por produto?\n\nFonte: AWS Machine Learning\n\n@gustavobaroni.ai",
+  "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/"
  }
 ]
