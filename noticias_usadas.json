@@ -262,5 +262,21 @@
  {
   "titulo": "GUESS usa Amazon Bedrock para criar assistente de looks de compras",
   "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/"
+ },
+ {
+  "titulo": "OpenAI lança GPT-6.3 Astra com processamento nativo de vídeo e áudio",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+ },
+ {
+  "titulo": "Mozilla descobre 146 falhas no Firefox usando IA em três semanas",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+ },
+ {
+  "titulo": "Polêmica sobre o fim dos modelos de IA abertos ganha força no mercado",
+  "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+ },
+ {
+  "titulo": "AWS e Anthropic lançam Claude Managed Agents no Amazon Bedrock",
+  "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
  }
 ]

@@ -922,5 +922,61 @@
   ],
   "legenda": "A GUESS colocou agentes de IA na AWS para transformar pedidos livres de clientes em compras reais do catalogo. E a IA gerando faturamento direto em vez de apenas bater papo. No seu negocio, o cliente ja pede solucoes prontas ou ainda precisa procurar produto por produto?\n\nFonte: AWS Machine Learning\n\n@gustavobaroni.ai",
   "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/"
+ },
+ {
+  "noticia": 67,
+  "tipo": "noticia",
+  "data": "2026-12-12",
+  "slides": [
+   "n20261212_067_s1.jpg",
+   "n20261212_067_s2.jpg",
+   "n20261212_067_s3.jpg",
+   "n20261212_067_s4.jpg",
+   "n20261212_067_s5.jpg"
+  ],
+  "legenda": "A OpenAI lançou o GPT-6.3 Astra, que entende áudio e vídeo nativamente sem precisar converter tudo para texto primeiro. Isso muda bastante como estruturamos pipelines multimídia. Vale a pena trocar pipelines consolidados para testar o processamento nativo de vídeo?\n\nFonte: OpenAI\n\n@gustavobaroni.ai",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+ },
+ {
+  "noticia": 68,
+  "tipo": "noticia",
+  "data": "2026-12-12",
+  "slides": [
+   "n20261212_068_s1.jpg",
+   "n20261212_068_s2.jpg",
+   "n20261212_068_s3.jpg",
+   "n20261212_068_s4.jpg",
+   "n20261212_068_s5.jpg"
+  ],
+  "legenda": "A Mozilla encontrou 146 bugs no Firefox em apenas três semanas usando IA. O trabalho foi feito em conjunto com os engenheiros da empresa, que revisaram cada falha. Sua empresa já confia em relatórios de segurança gerados por IA sem revisão humana?\n\nFonte: OpenAI\n\n@gustavobaroni.ai",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+ },
+ {
+  "noticia": 69,
+  "tipo": "noticia",
+  "data": "2026-12-12",
+  "slides": [
+   "n20261212_069_s1.jpg",
+   "n20261212_069_s2.jpg",
+   "n20261212_069_s3.jpg",
+   "n20261212_069_s4.jpg",
+   "n20261212_069_s5.jpg"
+  ],
+  "legenda": "O debate sobre o fechamento de modelos de IA de código aberto esquentou esta semana com discussões sobre o TRACE Act. O risco para quem desenvolve em cima de open-source é real. Regulações severas sobre IA aberta protegem a sociedade ou apenas os grandes laboratórios?\n\nFonte: Hacker News\n\n@gustavobaroni.ai",
+  "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+ },
+ {
+  "noticia": 70,
+  "tipo": "noticia",
+  "data": "2026-12-12",
+  "slides": [
+   "n20261212_070_s1.jpg",
+   "n20261212_070_s2.jpg",
+   "n20261212_070_s3.jpg",
+   "n20261212_070_s4.jpg",
+   "n20261212_070_s5.jpg"
+  ],
+  "legenda": "A AWS colocou em prévia os Claude Managed Agents no Amazon Bedrock para rodar agentes sob permissões IAM corporativas. Isso resolve a trava de segurança que impedia o uso de agentes em sistemas legados. Sua infraestrutura atual de TI está pronta para conceder acessos automatizados a agentes de IA?\n\nFonte: AWS Machine Learning\n\n@gustavobaroni.ai",
+  "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
  }
 ]
