@@ -978,5 +978,61 @@
   ],
   "legenda": "A AWS colocou em prévia os Claude Managed Agents no Amazon Bedrock para rodar agentes sob permissões IAM corporativas. Isso resolve a trava de segurança que impedia o uso de agentes em sistemas legados. Sua infraestrutura atual de TI está pronta para conceder acessos automatizados a agentes de IA?\n\nFonte: AWS Machine Learning\n\n@gustavobaroni.ai",
   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
+ },
+ {
+  "noticia": 71,
+  "tipo": "noticia",
+  "data": "2026-12-13",
+  "slides": [
+   "n20261213_071_s1.jpg",
+   "n20261213_071_s2.jpg",
+   "n20261213_071_s3.jpg",
+   "n20261213_071_s4.jpg",
+   "n20261213_071_s5.jpg"
+  ],
+  "legenda": "A OpenAI colocou na rua o GPT-6.3 Astra processando vídeo e som de ponta a ponta sem gambiarras intermediárias. Na prática, você ganha quase a mesma inteligência do topo da tabela pagando quatro vezes menos. Você prefere pagar mais pelo líder absoluto ou rodar o segundo colocado por um quarto do valor?\n\nFonte: The Verge / Artificial Analysis\n\n@gustavobaroni.ai",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+ },
+ {
+  "noticia": 72,
+  "tipo": "noticia",
+  "data": "2026-12-13",
+  "slides": [
+   "n20261213_072_s1.jpg",
+   "n20261213_072_s2.jpg",
+   "n20261213_072_s3.jpg",
+   "n20261213_072_s4.jpg",
+   "n20261213_072_s5.jpg"
+  ],
+  "legenda": "O WhatsApp agora usa inteligência artificial local para farejar golpes e travar chats suspeitos antes do clique. Se a sua empresa aborda clientes pelo app, a régua de conformidade acaba de subir drasticamente. Essa trava vai proteger o público ou vai sabotar operações de vendas sérias?\n\nFonte: Wired\n\n@gustavobaroni.ai",
+  "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"
+ },
+ {
+  "noticia": 73,
+  "tipo": "noticia",
+  "data": "2026-12-13",
+  "slides": [
+   "n20261213_073_s1.jpg",
+   "n20261213_073_s2.jpg",
+   "n20261213_073_s3.jpg",
+   "n20261213_073_s4.jpg",
+   "n20261213_073_s5.jpg"
+  ],
+  "legenda": "Quem construiu as defesas de Anthropic e OpenAI agora está no Congresso pedindo leis para conter as próprias criadoras. A disputa desenfreada pode forçar intervenções que mudarão as regras para quem constrói sobre essas plataformas. Você acha que o governo tem que frear os laboratórios ou o mercado deve correr solto?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+ },
+ {
+  "noticia": 74,
+  "tipo": "noticia",
+  "data": "2026-12-13",
+  "slides": [
+   "n20261213_074_s1.jpg",
+   "n20261213_074_s2.jpg",
+   "n20261213_074_s3.jpg",
+   "n20261213_074_s4.jpg",
+   "n20261213_074_s5.jpg"
+  ],
+  "legenda": "O Google atualizou o detector do SynthID para capturar metadados C2PA e expor qualquer mídia feita por máquina. Tentar esconder que você usa inteligência artificial na sua produção ficou ainda mais arriscado. Rastrear a origem de cada imagem vai organizar a internet ou vai burocratizar quem cria?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
  }
 ]

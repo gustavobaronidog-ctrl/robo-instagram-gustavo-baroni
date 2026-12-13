@@ -278,5 +278,21 @@
  {
   "titulo": "AWS e Anthropic lançam Claude Managed Agents no Amazon Bedrock",
   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
+ },
+ {
+  "titulo": "OpenAI lança GPT-6.3 Astra com visão e áudio nativos",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+ },
+ {
+  "titulo": "WhatsApp lança IA no aparelho para barrar golpes em tempo real",
+  "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"
+ },
+ {
+  "titulo": "Ex-funcionários de OpenAI e Anthropic pedem freio legal a laboratórios",
+  "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+ },
+ {
+  "titulo": "Google atualiza SynthID para rastrear metadados de credencial C2PA",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
  }
 ]
