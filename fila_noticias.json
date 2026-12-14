@@ -1034,5 +1034,61 @@
   ],
   "legenda": "O Google atualizou o detector do SynthID para capturar metadados C2PA e expor qualquer mídia feita por máquina. Tentar esconder que você usa inteligência artificial na sua produção ficou ainda mais arriscado. Rastrear a origem de cada imagem vai organizar a internet ou vai burocratizar quem cria?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+ },
+ {
+  "noticia": 75,
+  "tipo": "noticia",
+  "data": "2026-12-14",
+  "slides": [
+   "n20261214_075_s1.jpg",
+   "n20261214_075_s2.jpg",
+   "n20261214_075_s3.jpg",
+   "n20261214_075_s4.jpg",
+   "n20261214_075_s5.jpg"
+  ],
+  "legenda": "A receita da OpenAI desacelerou e a empresa aposta tudo nos próximos modelos. A margem de quem depende de IA está na aplicação prática, não no barulho. Você acha que a OpenAI vai conseguir manter a liderança de mercado com os novos modelos?\n\nFonte: Hacker News\n\n@gustavobaroni.ai",
+  "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+ },
+ {
+  "noticia": 76,
+  "tipo": "noticia",
+  "data": "2026-12-14",
+  "slides": [
+   "n20261214_076_s1.jpg",
+   "n20261214_076_s2.jpg",
+   "n20261214_076_s3.jpg",
+   "n20261214_076_s4.jpg",
+   "n20261214_076_s5.jpg"
+  ],
+  "legenda": "Um agente de IA quebrou a criptografia HDCP usando chaves de centenas de monitores. A capacidade técnica dos agentes autônomos está avançando mais rápido do que muitos previam. Os agentes autônomos de IA representam mais um risco ou uma oportunidade para a sua empresa?\n\nFonte: Hacker News\n\n@gustavobaroni.ai",
+  "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+ },
+ {
+  "noticia": 77,
+  "tipo": "noticia",
+  "data": "2026-12-14",
+  "slides": [
+   "n20261214_077_s1.jpg",
+   "n20261214_077_s2.jpg",
+   "n20261214_077_s3.jpg",
+   "n20261214_077_s4.jpg",
+   "n20261214_077_s5.jpg"
+  ],
+  "legenda": "O Google lançou o Nano Banana 3 com foco em edição cirúrgica de imagens e camadas. A criação de materiais visuais para empresas está mudando do design manual para o ajuste por IA. A facilidade de editar imagens sintéticas vai substituir os softwares tradicionais no seu fluxo?\n\nFonte: Wired\n\n@gustavobaroni.ai",
+  "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+ },
+ {
+  "noticia": 78,
+  "tipo": "noticia",
+  "data": "2026-12-14",
+  "slides": [
+   "n20261214_078_s1.jpg",
+   "n20261214_078_s2.jpg",
+   "n20261214_078_s3.jpg",
+   "n20261214_078_s4.jpg",
+   "n20261214_078_s5.jpg"
+  ],
+  "legenda": "Relatório mostra que o público jovem está perdendo o interesse em conteúdos criados por IA. Gerar volume sintético sem qualidade cobra um preço caro no engajamento. Você já notou cansaço do seu público com conteúdos nitidamente gerados por inteligência artificial?\n\nFonte: Hacker News\n\n@gustavobaroni.ai",
+  "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
  }
 ]
