@@ -310,5 +310,21 @@
  {
   "titulo": "Público jovem perde o interesse em conteúdos criados por IA",
   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+ },
+ {
+  "titulo": "OpenAI lança Skydive para controlar computadores por voz no Mac",
+  "url": "https://openai.com/index/meet-skydive"
+ },
+ {
+  "titulo": "AWS apresenta ferramentas para governar frotas de agentes e conter custos de IA",
+  "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/"
+ },
+ {
+  "titulo": "Meta comprou e escaneou milhões de livros físicos para treinar modelos de IA",
+  "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+ },
+ {
+  "titulo": "Startups pagam US$ 500 por hora a médicos para criarem clones de IA para farmas",
+  "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
  }
 ]

@@ -1090,5 +1090,61 @@
   ],
   "legenda": "Relatório mostra que o público jovem está perdendo o interesse em conteúdos criados por IA. Gerar volume sintético sem qualidade cobra um preço caro no engajamento. Você já notou cansaço do seu público com conteúdos nitidamente gerados por inteligência artificial?\n\nFonte: Hacker News\n\n@gustavobaroni.ai",
   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+ },
+ {
+  "noticia": 79,
+  "tipo": "noticia",
+  "data": "2026-12-15",
+  "slides": [
+   "n20261215_079_s1.jpg",
+   "n20261215_079_s2.jpg",
+   "n20261215_079_s3.jpg",
+   "n20261215_079_s4.jpg",
+   "n20261215_079_s5.jpg"
+  ],
+  "legenda": "A OpenAI lançou o Skydive para fazer o ChatGPT operar a tela do Mac por comandos de voz. A interação deixa de ser um chat e vira execução direta de tarefas no computador. Você confiaria na IA para mexer sozinha no seu computador sem você checar cada clique?\n\nFonte: OpenAI\n\n@gustavobaroni.ai",
+  "url": "https://openai.com/index/meet-skydive"
+ },
+ {
+  "noticia": 80,
+  "tipo": "noticia",
+  "data": "2026-12-15",
+  "slides": [
+   "n20261215_080_s1.jpg",
+   "n20261215_080_s2.jpg",
+   "n20261215_080_s3.jpg",
+   "n20261215_080_s4.jpg",
+   "n20261215_080_s5.jpg"
+  ],
+  "legenda": "A AWS lançou soluções no re:Invent para governar frotas de agentes de IA e barrar explosões de custos operacionais. O jogo agora é ter controle financeiro rigoroso sobre a infraestrutura em produção. Sua empresa já mede o custo por execução de cada agente de IA rodando na operação?\n\nFonte: AWS Machine Learning\n\n@gustavobaroni.ai",
+  "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/"
+ },
+ {
+  "noticia": 81,
+  "tipo": "noticia",
+  "data": "2026-12-15",
+  "slides": [
+   "n20261215_081_s1.jpg",
+   "n20261215_081_s2.jpg",
+   "n20261215_081_s3.jpg",
+   "n20261215_081_s4.jpg",
+   "n20261215_081_s5.jpg"
+  ],
+  "legenda": "A Meta montou uma estrutura para comprar e escanear milhões de livros físicos para treinar sua IA. A busca por dados não contaminados pela internet virou uma prioridade física para os laboratórios. Você acha legítimo as Big Techs escanearem livros físicos comprados para treinar IA comercial?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
+  "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+ },
+ {
+  "noticia": 82,
+  "tipo": "noticia",
+  "data": "2026-12-15",
+  "slides": [
+   "n20261215_082_s1.jpg",
+   "n20261215_082_s2.jpg",
+   "n20261215_082_s3.jpg",
+   "n20261215_082_s4.jpg",
+   "n20261215_082_s5.jpg"
+  ],
+  "legenda": "Startups estão pagando US$ 500 por hora para clonar o raciocínio de médicos e vender a análise para a indústria farmacêutica. O conhecimento técnico sênior está sendo transformado em ativo digital escalável. Você venderia a réplica do seu raciocínio profissional para ser consultada por algoritmos de terceiros?\n\nFonte: MIT Technology Review\n\n@gustavobaroni.ai",
+  "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
  }
 ]
