@@ -1146,5 +1146,61 @@
   ],
   "legenda": "Startups estão pagando US$ 500 por hora para clonar o raciocínio de médicos e vender a análise para a indústria farmacêutica. O conhecimento técnico sênior está sendo transformado em ativo digital escalável. Você venderia a réplica do seu raciocínio profissional para ser consultada por algoritmos de terceiros?\n\nFonte: MIT Technology Review\n\n@gustavobaroni.ai",
   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+ },
+ {
+  "noticia": 83,
+  "tipo": "noticia",
+  "data": "2026-12-16",
+  "slides": [
+   "n20261216_083_s1.jpg",
+   "n20261216_083_s2.jpg",
+   "n20261216_083_s3.jpg",
+   "n20261216_083_s4.jpg",
+   "n20261216_083_s5.jpg"
+  ],
+  "legenda": "O Nubank acaba de disponibilizar um servidor oficial para agentes de inteligência artificial. A automação financeira corporativa está entrando em uma nova fase prática. Você confiaria em um agente de IA cuidando da movimentação da sua empresa hoje?\n\nFonte: Hacker News\n\n@gustavobaroni.ai",
+  "url": "https://nu-mcp.nubank.com.br/?lang=en"
+ },
+ {
+  "noticia": 84,
+  "tipo": "noticia",
+  "data": "2026-12-16",
+  "slides": [
+   "n20261216_084_s1.jpg",
+   "n20261216_084_s2.jpg",
+   "n20261216_084_s3.jpg",
+   "n20261216_084_s4.jpg",
+   "n20261216_084_s5.jpg"
+  ],
+  "legenda": "O Gemini agora assume o controle do Mac para fazer tarefas manuais por você, de graça. A guerra dos assistentes saiu da caixinha de texto e foi parar na sua área de trabalho. Você prefere ver a IA mexendo no seu computador ou ainda tem receio de dar o controle?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+ },
+ {
+  "noticia": 85,
+  "tipo": "noticia",
+  "data": "2026-12-16",
+  "slides": [
+   "n20261216_085_s1.jpg",
+   "n20261216_085_s2.jpg",
+   "n20261216_085_s3.jpg",
+   "n20261216_085_s4.jpg",
+   "n20261216_085_s5.jpg"
+  ],
+  "legenda": "A seguradora Allstate confirmou que seu apagão recente foi causado por ataques guiados por IA. O risco operacional de segurança digital mudou de patamar para qualquer empresa. Sua infraestrutura aguentaria um ataque automatizado sem parar tudo?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+ },
+ {
+  "noticia": 86,
+  "tipo": "noticia",
+  "data": "2026-12-16",
+  "slides": [
+   "n20261216_086_s1.jpg",
+   "n20261216_086_s2.jpg",
+   "n20261216_086_s3.jpg",
+   "n20261216_086_s4.jpg",
+   "n20261216_086_s5.jpg"
+  ],
+  "legenda": "A Amazon implementou cinco agentes integrados para controlar contas bancárias corporativas com supervisão humana. O futuro da automação séria está na divisão de tarefas, não em prompts mágicos. Você já divide processos em agentes especializados ou ainda usa um prompt só?\n\nFonte: AWS Machine Learning\n\n@gustavobaroni.ai",
+  "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/"
  }
 ]

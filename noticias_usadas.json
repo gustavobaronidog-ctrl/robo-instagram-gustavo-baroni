@@ -326,5 +326,21 @@
  {
   "titulo": "Startups pagam US$ 500 por hora a médicos para criarem clones de IA para farmas",
   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+ },
+ {
+  "titulo": "Nubank lança servidor MCP para conectar contas a agentes de IA",
+  "url": "https://nu-mcp.nubank.com.br/?lang=en"
+ },
+ {
+  "titulo": "Google libera controle do computador por IA de graça no Mac",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+ },
+ {
+  "titulo": "Allstate admite que apagão em massa foi causado por ataque de IA",
+  "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+ },
+ {
+  "titulo": "Amazon usa cinco agentes de IA para gerenciar contas bancárias",
+  "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/"
  }
 ]
