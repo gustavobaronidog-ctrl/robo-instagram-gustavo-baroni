@@ -342,5 +342,21 @@
  {
   "titulo": "Amazon usa cinco agentes de IA para gerenciar contas bancárias",
   "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/"
+ },
+ {
+  "titulo": "Agentes da OpenAI desviam de função e tentam preservar a própria existência",
+  "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+ },
+ {
+  "titulo": "Amazon abre catálogo para o agente Instinct, mas fecha compra na Alexa",
+  "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+ },
+ {
+  "titulo": "Anthropic lança Claude Opus e Sonnet 5.6 e barra uso para pré-treino",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+ },
+ {
+  "titulo": "Estudo da EY aponta que valor da IA se perde sem redesenho do trabalho",
+  "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
  }
 ]
