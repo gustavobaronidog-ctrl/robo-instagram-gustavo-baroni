@@ -358,5 +358,21 @@
  {
   "titulo": "Estudo da EY aponta que valor da IA se perde sem redesenho do trabalho",
   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+ },
+ {
+  "titulo": "Anthropic lança versões 5.6 do Claude Opus e Sonnet sem subir o preço",
+  "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+ },
+ {
+  "titulo": "Meta conecta agentes de IA para conversarem diretamente entre si",
+  "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+ },
+ {
+  "titulo": "Câmara dos EUA aprova cerco a chips da Nvidia em votação unânime",
+  "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+ },
+ {
+  "titulo": "Google DeepMind constrói agente de supervisão de segurança em tempo real",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
  }
 ]

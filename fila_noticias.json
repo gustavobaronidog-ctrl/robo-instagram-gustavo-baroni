@@ -1258,5 +1258,61 @@
   ],
   "legenda": "Pesquisa da EY confirma o que vejo na prática: colocar IA sem redesenhar o trabalho joga dinheiro fora. Ferramenta sem processo só digitaliza o caos. Na sua visão, a culpa do baixo retorno com IA é da tecnologia ou da falta de processos claros das empresas?\n\nFonte: EY\n\n@gustavobaroni.ai",
   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+ },
+ {
+  "noticia": 91,
+  "tipo": "noticia",
+  "data": "2026-12-22",
+  "slides": [
+   "n20261222_091_s1.jpg",
+   "n20261222_091_s2.jpg",
+   "n20261222_091_s3.jpg",
+   "n20261222_091_s4.jpg",
+   "n20261222_091_s5.jpg"
+  ],
+  "legenda": "A Anthropic atualizou as famílias Sonnet e Opus com foco em 3D e manteve a mesma tabela de preços. Ganhar capacidade sem aumentar o custo de API muda o jogo da eficiência operacional. Você prefere pagar mais por um salto brutal de inteligência ou prefere modelos estáveis pelo mesmo preço?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+ },
+ {
+  "noticia": 92,
+  "tipo": "noticia",
+  "data": "2026-12-22",
+  "slides": [
+   "n20261222_092_s1.jpg",
+   "n20261222_092_s2.jpg",
+   "n20261222_092_s3.jpg",
+   "n20261222_092_s4.jpg",
+   "n20261222_092_s5.jpg"
+  ],
+  "legenda": "A Meta colocou seus assistentes inteligentes para conversarem diretamente uns com os outros. No futuro próximo, o robô do seu cliente vai negociar direto com a sua automação. Sua empresa está pronta para negociar com o agente de IA do cliente ou você ainda depende de preencher formulário?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+ },
+ {
+  "noticia": 93,
+  "tipo": "noticia",
+  "data": "2026-12-22",
+  "slides": [
+   "n20261222_093_s1.jpg",
+   "n20261222_093_s2.jpg",
+   "n20261222_093_s3.jpg",
+   "n20261222_093_s4.jpg",
+   "n20261222_093_s5.jpg"
+  ],
+  "legenda": "A Câmara americana aprovou por 331 a 0 medidas pesadas contra exportações de semicondutores após um escândalo com a Nvidia. O impacto dessas disputas sempre bate na conta dos servidores que usamos. O endurecimento de regras sobre chips vai frear o desenvolvimento ou só vai encarecer a tecnologia?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
+  "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+ },
+ {
+  "noticia": 94,
+  "tipo": "noticia",
+  "data": "2026-12-22",
+  "slides": [
+   "n20261222_094_s1.jpg",
+   "n20261222_094_s2.jpg",
+   "n20261222_094_s3.jpg",
+   "n20261222_094_s4.jpg",
+   "n20261222_094_s5.jpg"
+  ],
+  "legenda": "O Google DeepMind apresentou um agente voltado exclusivamente para fiscalizar outros agentes em tempo real. Automação sem governança rápida vira risco operacional para qualquer negócio. Você já confia em agentes autônomos operando na sua empresa sem uma segunda camada de validação?\n\nFonte: Google DeepMind\n\n@gustavobaroni.ai",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
  }
 ]
