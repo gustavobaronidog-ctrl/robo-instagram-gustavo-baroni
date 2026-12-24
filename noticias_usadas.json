@@ -374,5 +374,21 @@
  {
   "titulo": "Google DeepMind constrói agente de supervisão de segurança em tempo real",
   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+ },
+ {
+  "titulo": "Nvidia decide virar empresa de modelos de IA de fronteira",
+  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+ },
+ {
+  "titulo": "HPE usa camada semântica com IA para controlar custos em nuvem",
+  "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/"
+ },
+ {
+  "titulo": "Chamadas por ataques cibernéticos sobem 3.000% com avanço de IA",
+  "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+ },
+ {
+  "titulo": "OpenAI retoma testes do modelo experimental EIM-1 após falha",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
  }
 ]

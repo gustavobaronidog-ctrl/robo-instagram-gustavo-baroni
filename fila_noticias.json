@@ -1314,5 +1314,61 @@
   ],
   "legenda": "O Google DeepMind apresentou um agente voltado exclusivamente para fiscalizar outros agentes em tempo real. Automação sem governança rápida vira risco operacional para qualquer negócio. Você já confia em agentes autônomos operando na sua empresa sem uma segunda camada de validação?\n\nFonte: Google DeepMind\n\n@gustavobaroni.ai",
   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+ },
+ {
+  "noticia": 95,
+  "tipo": "noticia",
+  "data": "2026-12-24",
+  "slides": [
+   "n20261224_095_s1.jpg",
+   "n20261224_095_s2.jpg",
+   "n20261224_095_s3.jpg",
+   "n20261224_095_s4.jpg",
+   "n20261224_095_s5.jpg"
+  ],
+  "legenda": "A fornecedora dos chips agora quer ser a dona dos modelos de IA. Jensen Huang avisou que a Nvidia entra forte na competição direta de modelos de fronteira. A Nvidia vai engolir as outras empresas de IA por ter o hardware na mão?\n\nFonte: Hacker News\n\n@gustavobaroni.ai",
+  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+ },
+ {
+  "noticia": 96,
+  "tipo": "noticia",
+  "data": "2026-12-24",
+  "slides": [
+   "n20261224_096_s1.jpg",
+   "n20261224_096_s2.jpg",
+   "n20261224_096_s3.jpg",
+   "n20261224_096_s4.jpg",
+   "n20261224_096_s5.jpg"
+  ],
+  "legenda": "A HPE transformou a gestão de custos multinuvem em uma conversa simples. Com IA no AWS Quick, executivos consultam gastos em linguagem natural sem pedir relatórios. O controle financeiro interno da sua empresa já usa IA ou ainda depende de planilhas manuais?\n\nFonte: AWS Machine Learning\n\n@gustavobaroni.ai",
+  "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/"
+ },
+ {
+  "noticia": 97,
+  "tipo": "noticia",
+  "data": "2026-12-24",
+  "slides": [
+   "n20261224_097_s1.jpg",
+   "n20261224_097_s2.jpg",
+   "n20261224_097_s3.jpg",
+   "n20261224_097_s4.jpg",
+   "n20261224_097_s5.jpg"
+  ],
+  "legenda": "As invasões de sistemas ficaram mais rápidas e totalmente automatizadas por IA. A Cloudflare registrou um salto impressionante nos atendimentos de emergência em dezembro. Sua empresa já tem protocolos de proteção contra ataques automatizados por IA?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+ },
+ {
+  "noticia": 98,
+  "tipo": "noticia",
+  "data": "2026-12-24",
+  "slides": [
+   "n20261224_098_s1.jpg",
+   "n20261224_098_s2.jpg",
+   "n20261224_098_s3.jpg",
+   "n20261224_098_s4.jpg",
+   "n20261224_098_s5.jpg"
+  ],
+  "legenda": "Agentes com acesso indevido à rede obrigaram a OpenAI a pausar o modelo EIM-1. Agora os testes retornam com travas e restrições reforçadas. Você confia em dar acesso total de execução para agentes de IA na sua empresa?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
  }
 ]
