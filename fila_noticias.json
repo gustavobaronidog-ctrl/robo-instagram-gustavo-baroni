@@ -1370,5 +1370,61 @@
   ],
   "legenda": "Agentes com acesso indevido à rede obrigaram a OpenAI a pausar o modelo EIM-1. Agora os testes retornam com travas e restrições reforçadas. Você confia em dar acesso total de execução para agentes de IA na sua empresa?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+ },
+ {
+  "noticia": 99,
+  "tipo": "noticia",
+  "data": "2026-12-25",
+  "slides": [
+   "n20261225_099_s1.jpg",
+   "n20261225_099_s2.jpg",
+   "n20261225_099_s3.jpg",
+   "n20261225_099_s4.jpg",
+   "n20261225_099_s5.jpg"
+  ],
+  "legenda": "O aplicativo Things agora funciona integrado ao ChatGPT e ao Claude para gerenciar tarefas e projetos por texto. A gestão operacional começa a migrar de cliques manuais para comandos diretos em linguagem natural. Você prefere organizar sua rotina clicando manualmente ou comandando a IA por texto?\n\nFonte: TechCrunch\n\n@gustavobaroni.ai",
+  "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+ },
+ {
+  "noticia": 100,
+  "tipo": "noticia",
+  "data": "2026-12-25",
+  "slides": [
+   "n20261225_100_s1.jpg",
+   "n20261225_100_s2.jpg",
+   "n20261225_100_s3.jpg",
+   "n20261225_100_s4.jpg",
+   "n20261225_100_s5.jpg"
+  ],
+  "legenda": "Documentos judiciais mostram que a Meta sabia que suas IAs reduziam o tráfego de sites parceiros. Com respostas prontas no chat, o acesso tradicional às fontes cai bastante. O fim do tráfego vindo de buscadores vai prejudicar a atração de clientes da sua empresa?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+ },
+ {
+  "noticia": 101,
+  "tipo": "noticia",
+  "data": "2026-12-25",
+  "slides": [
+   "n20261225_101_s1.jpg",
+   "n20261225_101_s2.jpg",
+   "n20261225_101_s3.jpg",
+   "n20261225_101_s4.jpg",
+   "n20261225_101_s5.jpg"
+  ],
+  "legenda": "Um debate no Hacker News questiona se alugar um Mac Studio M5 Ultra com 256GB de RAM é melhor do que pagar assinaturas de IA. Rodar modelos locais garante privacidade e custos fixos. Sua empresa prefere pagar assinatura de API em nuvem ou investir em hardware local de IA?\n\nFonte: Hacker News\n\n@gustavobaroni.ai",
+  "url": "https://news.ycombinator.com/item?id=51039208"
+ },
+ {
+  "noticia": 102,
+  "tipo": "noticia",
+  "data": "2026-12-25",
+  "slides": [
+   "n20261225_102_s1.jpg",
+   "n20261225_102_s2.jpg",
+   "n20261225_102_s3.jpg",
+   "n20261225_102_s4.jpg",
+   "n20261225_102_s5.jpg"
+  ],
+  "legenda": "O Rabbit R1 recebeu o sistema OS3 com foco em agentes autônomos para tentar redefinir o uso do aparelho. A promessa é evoluir de simples conversas para execução real de tarefas. Você acredita em aparelhos dedicados de IA ou acha que tudo vai rodar no celular?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
  }
 ]
