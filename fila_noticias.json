@@ -1426,5 +1426,61 @@
   ],
   "legenda": "O Rabbit R1 recebeu o sistema OS3 com foco em agentes autônomos para tentar redefinir o uso do aparelho. A promessa é evoluir de simples conversas para execução real de tarefas. Você acredita em aparelhos dedicados de IA ou acha que tudo vai rodar no celular?\n\nFonte: The Verge\n\n@gustavobaroni.ai",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+ },
+ {
+  "noticia": 103,
+  "tipo": "noticia",
+  "data": "2026-12-26",
+  "slides": [
+   "n20261226_103_s1.jpg",
+   "n20261226_103_s2.jpg",
+   "n20261226_103_s3.jpg",
+   "n20261226_103_s4.jpg",
+   "n20261226_103_s5.jpg"
+  ],
+  "legenda": "A privacidade dos dados corporativos em modelos de ponta voltou ao centro do debate técnico. Desenvolvedores questionam se dados com opt-out continuam sendo usados nos bastidores. Você realmente confia nas opções de privacidade das big techs de IA ou assume o risco de vazar processos internos?\n\nFonte: Hacker News\n\n@gustavobaroni.ai",
+  "url": "https://news.ycombinator.com/item?id=51050528"
+ },
+ {
+  "noticia": 104,
+  "tipo": "noticia",
+  "data": "2026-12-26",
+  "slides": [
+   "n20261226_104_s1.jpg",
+   "n20261226_104_s2.jpg",
+   "n20261226_104_s3.jpg",
+   "n20261226_104_s4.jpg",
+   "n20261226_104_s5.jpg"
+  ],
+  "legenda": "O Google acabou de liberar os Gems do Gemini para todos, sem exigir plano pago. Criar instruções e habilidades customizadas agora virou commodity gratuita. Essa liberação gratuita faz sua empresa migrar para o Google ou você prefere ferramentas pagas?\n\nFonte: Wired\n\n@gustavobaroni.ai",
+  "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+ },
+ {
+  "noticia": 105,
+  "tipo": "noticia",
+  "data": "2026-12-26",
+  "slides": [
+   "n20261226_105_s1.jpg",
+   "n20261226_105_s2.jpg",
+   "n20261226_105_s3.jpg",
+   "n20261226_105_s4.jpg",
+   "n20261226_105_s5.jpg"
+  ],
+  "legenda": "A Perplexity abriu sua engenharia e mostrou como reduziu o tempo de resposta em suas sessões. Menos espera significa mais adoção e menos fricção no uso diário da IA. Na sua operação, você prioriza a velocidade imediata ou a profundidade máxima da análise?\n\nFonte: Perplexity (Hacker News)\n\n@gustavobaroni.ai",
+  "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster"
+ },
+ {
+  "noticia": 106,
+  "tipo": "noticia",
+  "data": "2026-12-26",
+  "slides": [
+   "n20261226_106_s1.jpg",
+   "n20261226_106_s2.jpg",
+   "n20261226_106_s3.jpg",
+   "n20261226_106_s4.jpg",
+   "n20261226_106_s5.jpg"
+  ],
+  "legenda": "Dados mostram que o que hoje é topo de linha roda no seu próprio notebook em cerca de 11 meses. A autonomia dos modelos locais está avançando em ritmo previsível e rápido. Vale a pena pagar caro por APIs proprietárias ou esperar menos de um ano para rodar tudo em casa?\n\nFonte: Epoch AI (Hacker News)\n\n@gustavobaroni.ai",
+  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
  }
 ]
